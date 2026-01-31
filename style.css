@@ -1,0 +1,98 @@
+* 
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+body 
+{
+    background: #f2f2f2;
+    display: flex;
+    justify-content: center;
+    padding: 30px;
+}
+.container {
+    background: #fff;
+    padding: 25px;
+    width: 350px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+h2 
+{
+    text-align: center;
+    margin-bottom: 20px;
+}
+.balance-box 
+{
+    text-align: center;
+    margin-bottom: 20px;
+}
+.summary 
+{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+.summary div 
+{
+    width: 48%;
+    background: #eee;
+    padding: 10px;
+    border-radius: 5px;
+    text-align: center;
+}
+.green 
+{
+    color: green;
+    font-weight: bold;
+}
+.red 
+{
+    color: red;
+    font-weight: bold;
+}
+.form input,
+.form select 
+{
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+}
+button 
+{
+    width: 100%;
+    padding: 10px;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+button:hover 
+{
+    background: #0056b3;
+}
+ul 
+{
+    list-style: none;
+    margin-top: 10px;
+}
+ul li 
+{
+    background: #eee;
+    padding: 10px;
+    margin: 5px 0;
+    border-left: 5px solid;
+    display: flex;
+    justify-content: space-between;
+}
+.credit-item 
+{
+    border-color: green;
+}
+.debit-item 
+{
+    border-color: red;
+}
